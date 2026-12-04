@@ -102,7 +102,7 @@ export default function Terms() {
                 <A href="https://www.tiktok.com/legal/page/row/privacy-policy/id">Kebijakan Privasi TikTok</A>.
               </>,
               "Untuk memakai Ayrus Social Scheduler, Anda menghubungkan akun TikTok milik Anda sendiri melalui TikTok Login Kit dan memberikan izin di layar persetujuan TikTok. Anda hanya boleh menghubungkan akun yang Anda miliki atau kelola secara sah.",
-              "Video yang Anda pilih dikirim ke inbox TikTok Anda sebagai draf setelah Anda memberikan izin. Kami tidak memublikasikan apa pun secara otomatis; Anda yang memutuskan untuk mengedit dan memublikasikannya di aplikasi TikTok, dan Anda bertanggung jawab atas konten yang Anda publikasikan.",
+              "Anda dapat memublikasikan video pilihan Anda langsung ke profil TikTok setelah meninjau pratinjau, menulis caption, dan memilih siapa yang dapat menonton, atau mengirimnya ke inbox TikTok sebagai draf untuk diselesaikan di aplikasi TikTok. Kami tidak memublikasikan apa pun tanpa Anda menekan tombol Post, dan Anda bertanggung jawab atas konten yang Anda publikasikan.",
               "Data TikTok Anda (token akses, open ID, nama tampilan) hanya dipakai untuk menjalankan fitur tersebut. Anda dapat memutus koneksi kapan saja lewat tombol Disconnect atau dengan mencabut akses di aplikasi TikTok, dan data TikTok Anda akan kami hapus sesuai Kebijakan Privasi.",
               "Konten yang kami unggah ke channel kami adalah karya kami sendiri atau materi yang kami miliki izin penggunaannya, dan dipublikasikan setelah disetujui oleh pemilik bisnis.",
               "Data contoh yang tampil di video (nama usaha, angka transaksi) bersifat ilustrasi kecuali disebutkan lain.",

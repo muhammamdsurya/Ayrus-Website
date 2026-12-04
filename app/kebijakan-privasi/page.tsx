@@ -130,8 +130,8 @@ export default function PrivacyPolicy() {
             <A href="/tools/tiktok">ayrusdigital.my.id/tools/tiktok</A> memakai{" "}
             <strong className="text-ink">TikTok for Developers</strong> (Login Kit dan Content Posting API) untuk
             membantu pelaku usaha kecil dan kreator mengelola konten TikTok mereka. Pengguna menghubungkan akun TikTok
-            miliknya sendiri melalui Login Kit, lalu dapat mengirim video pilihannya ke inbox TikTok sebagai draf setelah
-            memberikan izin. Penggunaan TikTok tunduk pada{" "}
+            miliknya sendiri melalui Login Kit, lalu dapat memublikasikan video pilihannya langsung ke profil TikTok
+            atau mengirimnya ke inbox TikTok sebagai draf, setelah memberikan izin. Penggunaan TikTok tunduk pada{" "}
             <A href="https://www.tiktok.com/legal/page/row/terms-of-service/id">Ketentuan Layanan TikTok</A> dan{" "}
             <A href="https://www.tiktok.com/legal/page/row/privacy-policy/id">Kebijakan Privasi TikTok</A>.
           </P>
@@ -140,6 +140,8 @@ export default function PrivacyPolicy() {
               <>
                 Akses hanya diberikan oleh pengguna sendiri lewat layar persetujuan TikTok. Izin yang diminta:{" "}
                 <strong className="text-ink">user.info.basic</strong> (menampilkan akun yang terhubung),{" "}
+                <strong className="text-ink">video.publish</strong> (memublikasikan video pilihan pengguna langsung ke
+                profil TikTok-nya, hanya setelah pengguna meninjau video dan menekan tombol Post),{" "}
                 <strong className="text-ink">video.upload</strong> (mengirim video ke inbox TikTok pengguna sebagai
                 draf), serta <strong className="text-ink">user.info.stats</strong> dan{" "}
                 <strong className="text-ink">video.list</strong> (menampilkan statistik akun dan video milik pengguna
@@ -151,8 +153,11 @@ export default function PrivacyPolicy() {
                 pengguna yang bersangkutan.
               </>,
               <>
-                Kami tidak pernah memublikasikan konten secara otomatis. Video masuk ke inbox TikTok sebagai draf, dan
-                pengguna sendiri yang memutuskan untuk mengedit dan memublikasikannya di aplikasi TikTok.
+                Kami tidak pernah memublikasikan konten tanpa tindakan pengguna. Sebelum posting langsung, pengguna
+                melihat pratinjau video, menulis caption, memilih siapa yang dapat menonton (tanpa pilihan bawaan),
+                mengatur izin komentar, Duet, dan Stitch, serta menandai konten promosi bila ada. Video baru dikirim
+                setelah pengguna menekan tombol Post. Pengguna juga dapat memilih mengirim video ke inbox TikTok sebagai
+                draf dan menyelesaikannya sendiri di aplikasi TikTok.
               </>,
               <>
                 Kami <strong className="text-ink">tidak</strong> mengakses, mengumpulkan, atau menyimpan data pengguna
@@ -206,7 +211,7 @@ export default function PrivacyPolicy() {
             items={[
               "Menjawab pertanyaan dan menyiapkan penawaran yang Anda minta.",
               "Mengunggah dan mengelola konten di channel YouTube, Facebook Page, Instagram, dan Threads milik Ayrus, serta memantau statistiknya.",
-              "Menjalankan fitur Ayrus Social Scheduler bagi pengguna yang menghubungkan akun TikTok: menampilkan akun yang terhubung, mengirim video pilihan pengguna ke inbox TikTok sebagai draf, dan menampilkan statistik akun serta video pengguna di dashboard.",
+              "Menjalankan fitur Ayrus Social Scheduler bagi pengguna yang menghubungkan akun TikTok: menampilkan akun yang terhubung, memublikasikan video pilihan pengguna ke profil TikTok-nya atau mengirimnya ke inbox TikTok sebagai draf atas perintah pengguna, dan menampilkan statistik akun serta video pengguna di dashboard.",
               "Memahami performa website secara agregat supaya kontennya bisa kami perbaiki.",
               "Memenuhi kewajiban hukum yang berlaku di Indonesia.",
             ]}
