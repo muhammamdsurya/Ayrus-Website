@@ -4,8 +4,8 @@ import { gmailLink, shareImage, site, waLink, waMessages } from "@/lib/site";
 
 const title = "Syarat dan Ketentuan";
 const description =
-  "Syarat dan ketentuan penggunaan website dan layanan Ayrus Digital Indonesia, termasuk konten yang kami publikasikan di YouTube dan TikTok.";
-const updated = "12 Oktober 2026";
+  "Syarat dan ketentuan penggunaan website dan layanan Ayrus Digital Indonesia, termasuk konten kami di YouTube dan layanan Ayrus Social Scheduler untuk TikTok.";
+const updated = "4 Desember 2026";
 const fullAddress = `${site.address.street}, ${site.address.city}, ${site.address.region}, Indonesia`;
 
 export const metadata: Metadata = {
@@ -39,7 +39,7 @@ export default function Terms() {
         lead={
           <>
             Syarat ini mengatur penggunaan website {site.url.replace("https://", "")} dan layanan {site.name},
-            termasuk konten yang kami publikasikan di channel YouTube dan akun TikTok milik kami.
+            termasuk konten kami di channel YouTube dan layanan Ayrus Social Scheduler untuk pengguna TikTok.
           </>
         }
       />
@@ -83,9 +83,11 @@ export default function Terms() {
           <H2 id="platform">5. Konten di YouTube dan TikTok</H2>
           <P>
             Kami memublikasikan video promosi dan edukasi buatan kami sendiri di channel YouTube{" "}
-            <A href="https://www.youtube.com/@AyrusDigitalIndonesia">Ayrus Digital Indonesia</A> dan akun TikTok{" "}
-            <A href={site.social.tiktok}>@ayrusdigital</A>. Untuk itu kami memakai alat internal yang terhubung ke
-            YouTube API Services dan TikTok API, hanya untuk akun milik kami sendiri.
+            <A href="https://www.youtube.com/@AyrusDigitalIndonesia">Ayrus Digital Indonesia</A> memakai alat internal
+            yang terhubung ke YouTube API Services, hanya untuk channel milik kami. Untuk TikTok, kami menyediakan
+            layanan <strong className="text-ink">Ayrus Social Scheduler</strong> di{" "}
+            <A href="/tools/tiktok">ayrusdigital.my.id/tools/tiktok</A> yang membantu pelaku usaha kecil dan kreator
+            mengelola konten TikTok mereka.
           </P>
           <UL
             items={[
@@ -99,8 +101,10 @@ export default function Terms() {
                 <A href="https://www.tiktok.com/legal/page/row/terms-of-service/id">Ketentuan Layanan TikTok</A> dan{" "}
                 <A href="https://www.tiktok.com/legal/page/row/privacy-policy/id">Kebijakan Privasi TikTok</A>.
               </>,
-              "Alat internal tersebut tidak tersedia untuk publik, dan kami tidak menghubungkan atau memublikasikan konten ke akun YouTube atau TikTok milik pihak lain.",
-              "Konten yang kami unggah adalah karya kami sendiri atau materi yang kami miliki izin penggunaannya, dan dipublikasikan setelah disetujui oleh pemilik bisnis.",
+              "Untuk memakai Ayrus Social Scheduler, Anda menghubungkan akun TikTok milik Anda sendiri melalui TikTok Login Kit dan memberikan izin di layar persetujuan TikTok. Anda hanya boleh menghubungkan akun yang Anda miliki atau kelola secara sah.",
+              "Video yang Anda pilih dikirim ke inbox TikTok Anda sebagai draf setelah Anda memberikan izin. Kami tidak memublikasikan apa pun secara otomatis; Anda yang memutuskan untuk mengedit dan memublikasikannya di aplikasi TikTok, dan Anda bertanggung jawab atas konten yang Anda publikasikan.",
+              "Data TikTok Anda (token akses, open ID, nama tampilan) hanya dipakai untuk menjalankan fitur tersebut. Anda dapat memutus koneksi kapan saja lewat tombol Disconnect atau dengan mencabut akses di aplikasi TikTok, dan data TikTok Anda akan kami hapus sesuai Kebijakan Privasi.",
+              "Konten yang kami unggah ke channel kami adalah karya kami sendiri atau materi yang kami miliki izin penggunaannya, dan dipublikasikan setelah disetujui oleh pemilik bisnis.",
               "Data contoh yang tampil di video (nama usaha, angka transaksi) bersifat ilustrasi kecuali disebutkan lain.",
             ]}
           />

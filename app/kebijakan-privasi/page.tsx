@@ -5,7 +5,7 @@ import { gmailLink, shareImage, site } from "@/lib/site";
 const title = "Kebijakan Privasi";
 const description =
   "Kebijakan privasi Ayrus Digital Indonesia: data apa yang kami kumpulkan, cara kami memakai YouTube API Services, TikTok API, dan Meta API (Facebook, Instagram, Threads), serta cara menghapus data dan mencabut akses.";
-const updated = "2 November 2026";
+const updated = "4 Desember 2026";
 const fullAddress = `${site.address.street}, ${site.address.city}, ${site.address.region}, Indonesia`;
 
 export const metadata: Metadata = {
@@ -52,9 +52,9 @@ export default function PrivacyPolicy() {
           <H2 id="ringkasan">1. Ringkasan</H2>
           <P>
             {site.name} (&quot;Ayrus&quot;, &quot;kami&quot;) adalah software house yang beralamat di {fullAddress}.
-            Kebijakan ini berlaku untuk website {site.url.replace("https://", "")} dan untuk alat internal kami yang
-            memublikasikan video ke channel YouTube dan akun TikTok milik kami sendiri menggunakan YouTube API Services dan
-            TikTok API.
+            Kebijakan ini berlaku untuk website {site.url.replace("https://", "")}, untuk alat internal kami yang
+            memublikasikan video ke channel YouTube milik kami menggunakan YouTube API Services, dan untuk layanan Ayrus
+            Social Scheduler yang memungkinkan pengguna menghubungkan akun TikTok miliknya melalui TikTok API.
           </P>
           <P>
             Dengan menggunakan website atau layanan kami, Anda menyetujui praktik yang dijelaskan dalam kebijakan ini
@@ -79,8 +79,9 @@ export default function PrivacyPolicy() {
                 pemrosesan). Lihat bagian 3.
               </>,
               <>
-                <strong className="text-ink">Data akun TikTok milik Ayrus sendiri</strong>: token akses, open ID, nama
-                tampilan, foto profil, serta status publikasi video yang kami unggah. Lihat bagian 4.
+                <strong className="text-ink">Data akun TikTok pengguna Ayrus Social Scheduler</strong>: token akses,
+                open ID, nama tampilan, dan foto profil dari akun yang Anda hubungkan sendiri, serta status pengiriman
+                video yang Anda pilih. Lihat bagian 4.
               </>,
               <>
                 <strong className="text-ink">Data akun Facebook Page, Instagram, dan Threads milik Ayrus sendiri</strong>:
@@ -125,22 +126,33 @@ export default function PrivacyPolicy() {
 
           <H2 id="tiktok">4. Penggunaan TikTok API</H2>
           <P>
-            Kami menggunakan <strong className="text-ink">TikTok for Developers</strong> (Login Kit dan Content
-            Posting API) untuk memublikasikan video buatan kami sendiri ke akun TikTok resmi kami,{" "}
-            <A href={site.social.tiktok}>@ayrusdigital</A>. Penggunaan TikTok tunduk pada{" "}
+            Layanan <strong className="text-ink">Ayrus Social Scheduler</strong> di{" "}
+            <A href="/tools/tiktok">ayrusdigital.my.id/tools/tiktok</A> memakai{" "}
+            <strong className="text-ink">TikTok for Developers</strong> (Login Kit dan Content Posting API) untuk
+            membantu pelaku usaha kecil dan kreator mengelola konten TikTok mereka. Pengguna menghubungkan akun TikTok
+            miliknya sendiri melalui Login Kit, lalu dapat mengirim video pilihannya ke inbox TikTok sebagai draf setelah
+            memberikan izin. Penggunaan TikTok tunduk pada{" "}
             <A href="https://www.tiktok.com/legal/page/row/terms-of-service/id">Ketentuan Layanan TikTok</A> dan{" "}
             <A href="https://www.tiktok.com/legal/page/row/privacy-policy/id">Kebijakan Privasi TikTok</A>.
           </P>
           <UL
             items={[
               <>
-                Alat ini bersifat internal: hanya dipakai oleh tim Ayrus dan hanya terhubung ke satu akun TikTok milik
-                kami. Tidak ada pengguna luar yang login atau menghubungkan akun TikTok mereka.
+                Akses hanya diberikan oleh pengguna sendiri lewat layar persetujuan TikTok. Izin yang diminta:{" "}
+                <strong className="text-ink">user.info.basic</strong> (menampilkan akun yang terhubung),{" "}
+                <strong className="text-ink">video.upload</strong> (mengirim video ke inbox TikTok pengguna sebagai
+                draf), serta <strong className="text-ink">user.info.stats</strong> dan{" "}
+                <strong className="text-ink">video.list</strong> (menampilkan statistik akun dan video milik pengguna
+                sendiri di dashboard).
               </>,
               <>
-                Data yang diakses dari TikTok hanya data akun kami sendiri: open ID, nama tampilan, dan foto profil
-                (untuk memastikan akun yang benar), opsi privasi postingan, serta status publikasi video yang kami
-                unggah.
+                Data yang kami simpan hanya token akses, open ID, dan nama tampilan (beserta foto profil yang
+                ditampilkan), semata untuk menjalankan fitur tersebut. Statistik akun dan video hanya ditampilkan kepada
+                pengguna yang bersangkutan.
+              </>,
+              <>
+                Kami tidak pernah memublikasikan konten secara otomatis. Video masuk ke inbox TikTok sebagai draf, dan
+                pengguna sendiri yang memutuskan untuk mengedit dan memublikasikannya di aplikasi TikTok.
               </>,
               <>
                 Kami <strong className="text-ink">tidak</strong> mengakses, mengumpulkan, atau menyimpan data pengguna
@@ -151,7 +163,8 @@ export default function PrivacyPolicy() {
                 TikTok kepada pihak ketiga.
               </>,
               <>
-                Setiap video baru dipublikasikan setelah disetujui oleh pemilik bisnis.
+                Pengguna dapat memutus koneksi kapan saja lewat tombol Disconnect di layanan atau dengan mencabut akses
+                di aplikasi TikTok (lihat bagian 9). Setelah itu token dicabut dan data TikTok pengguna kami hapus.
               </>,
             ]}
           />
@@ -192,7 +205,8 @@ export default function PrivacyPolicy() {
           <UL
             items={[
               "Menjawab pertanyaan dan menyiapkan penawaran yang Anda minta.",
-              "Mengunggah dan mengelola konten di channel YouTube, akun TikTok, Facebook Page, Instagram, dan Threads milik Ayrus, serta memantau statistiknya.",
+              "Mengunggah dan mengelola konten di channel YouTube, Facebook Page, Instagram, dan Threads milik Ayrus, serta memantau statistiknya.",
+              "Menjalankan fitur Ayrus Social Scheduler bagi pengguna yang menghubungkan akun TikTok: menampilkan akun yang terhubung, mengirim video pilihan pengguna ke inbox TikTok sebagai draf, dan menampilkan statistik akun serta video pengguna di dashboard.",
               "Memahami performa website secara agregat supaya kontennya bisa kami perbaiki.",
               "Memenuhi kewajiban hukum yang berlaku di Indonesia.",
             ]}
@@ -232,7 +246,7 @@ export default function PrivacyPolicy() {
           <H2 id="penyimpanan">8. Penyimpanan dan keamanan</H2>
           <UL
             items={[
-              "Token akses YouTube, TikTok, dan Meta (Facebook, Instagram, Threads) disimpan di server kami dengan akses terbatas hanya untuk tim Ayrus, dan diperbarui otomatis sesuai masa berlakunya.",
+              "Token akses YouTube, TikTok, dan Meta (Facebook, Instagram, Threads) disimpan di server kami dengan akses terbatas, dan diperbarui otomatis sesuai masa berlakunya. Token TikTok pengguna hanya dipakai untuk fitur yang pengguna jalankan sendiri.",
               "Metadata video kami simpan selama video tersebut masih ada di channel atau akun kami. File video lokal dihapus dari server setelah unggahan berhasil.",
               "Data kontak dari konsultasi disimpan selama masih diperlukan untuk komunikasi dan proyek, lalu dihapus bila tidak lagi dibutuhkan.",
               "Kami menerapkan langkah keamanan yang wajar, termasuk koneksi terenkripsi (HTTPS) dan pembatasan akses server.",
